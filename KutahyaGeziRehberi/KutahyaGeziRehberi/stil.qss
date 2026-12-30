@@ -1,0 +1,131 @@
+QWidget {
+    background-color: #F4F8FB;
+    color: #1B2A4A;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+}
+
+QLabel#BaslikLabel {
+    color: #102A43;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 6px;
+}
+
+QLabel#AltBaslikLabel {
+    color: #0E7C7B;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    margin-top: 12px;
+    padding: 12px;
+    font-weight: bold;
+    color: #102A43;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 4px;
+}
+
+QLineEdit, QTextEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #94A3B8;
+    border-radius: 4px;
+    padding: 6px 8px;
+    color: #1B2A4A;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus, QSpinBox:focus, QDateEdit:focus {
+    border: 1.5px solid #0E7C7B;
+}
+
+QPushButton {
+    background-color: #FFFFFF;
+    color: #0E7C7B;
+    border: 1.5px solid #0E7C7B;
+    border-radius: 4px;
+    padding: 7px 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #0E7C7B;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #095C5B;
+    color: #FFFFFF;
+}
+
+QPushButton#TehlikeBtn {
+    color: #B91C1C;
+    border-color: #B91C1C;
+}
+
+QPushButton#TehlikeBtn:hover {
+    background-color: #B91C1C;
+    color: #FFFFFF;
+}
+
+QFrame#YanMenu {
+    background-color: #102A43;
+    min-width: 210px;
+    max-width: 210px;
+}
+
+QFrame#YanMenu QLabel {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+QPushButton#MenuBtn {
+    background-color: transparent;
+    color: #E2E8F0;
+    border: none;
+    border-radius: 4px;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 13px;
+}
+
+QPushButton#MenuBtn:hover {
+    background-color: #1E3A5F;
+    color: #FFFFFF;
+}
+
+QPushButton#MenuBtn:checked {
+    background-color: #0E7C7B;
+    color: #FFFFFF;
+}
+
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    gridline-color: #E2E8F0;
+    selection-background-color: #CCFBF1;
+    selection-color: #102A43;
+}
+
+QHeaderView::section {
+    background-color: #E6F0F2;
+    color: #102A43;
+    padding: 6px;
+    border: 1px solid #CBD5E1;
+    font-weight: bold;
+}
+
+QFrame#OzetKart {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #0E7C7B;
+    border-radius: 6px;
+    padding: 10px;
+}
